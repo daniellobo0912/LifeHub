@@ -17,3 +17,19 @@ CREATE TABLE tarefas (
     usuario_id INT NOT NULL,
     FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
 );
+
+
+CREATE TABLE materias (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    usuario_id INT NOT NULL,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+);
+
+CREATE TABLE sessoes_estudo (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    materia_id INT NOT NULL,
+    inicio DATETIME NOT NULL,
+    fim DATETIME,
+    FOREIGN KEY (materia_id) REFERENCES materias(id)
+);

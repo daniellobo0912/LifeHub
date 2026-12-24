@@ -3,7 +3,7 @@ USE lifehub;
 
 CREATE TABLE usuarios (
     id INT PRIMARY KEY AUTO_INCREMENT,
-    nome VARCHAR(30) NOT NULL
+    nome VARCHAR(100) NOT NULL
 );
 
 CREATE TABLE tarefas (
@@ -32,4 +32,15 @@ CREATE TABLE sessoes_estudo (
     inicio DATETIME NOT NULL,
     fim DATETIME,
     FOREIGN KEY (materia_id) REFERENCES materias(id)
+);
+
+
+CREATE TABLE compromissos (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    titulo VARCHAR(100) NOT NULL,
+    descricao VARCHAR(500),
+    inicio DATETIME NOT NULL,
+    fim DATETIME NOT NULL,
+    usuario_id INT NOT NULL,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
 );

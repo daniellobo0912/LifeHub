@@ -5,8 +5,7 @@ public class Main {
     static void main() throws Exception {
         TarefaDAO dao = new TarefaDAO();
 
-        for (Tarefa tarefa : dao.listar()) {
-            System.out.println(tarefa.getTitulo() + " | " + tarefa.getStatus() + " | " + tarefa.estaAtrasada());
+        for (Tarefa tarefa : dao.listarPorStatus(Status.PENDENTE)) {
+            System.out.println(tarefa.getId() + " | " + tarefa.getTitulo());
         }
-    }
-}
+}}

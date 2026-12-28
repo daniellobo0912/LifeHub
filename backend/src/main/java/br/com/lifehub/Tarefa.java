@@ -1,7 +1,6 @@
 package br.com.lifehub;
 
 import java.time.LocalDate;
-import java.util.Date;
 
 public class Tarefa {
     private Integer id;

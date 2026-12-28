@@ -20,6 +20,18 @@ public class Tarefa {
         status = Status.PENDENTE;
     }
 
+    public Tarefa(int id, String titulo, String descricao, LocalDate prazo, Prioridade prioridade, Status status, LocalDate dataConclusao, Integer usuarioId){
+        this.id = id;
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.prazo = prazo;
+        this.prioridade = prioridade;
+        this.status = status;
+        this.dataConclusao = dataConclusao;
+        this.usuarioId = usuarioId;
+
+    }
+
     public void setDescricao(String descricao){
         this.descricao = descricao;
     }
